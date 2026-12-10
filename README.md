@@ -11,6 +11,10 @@ A command-line game written in Python. You play Rock, Paper, Scissors against th
 - Session statistics: matches played and matches won by you and by the computer
 - Replay support and clean exit with Ctrl+C
 
+<img width="744" height="911" alt="image" src="https://github.com/user-attachments/assets/354fcc21-8b62-4e2f-817e-d28b8c6d3b1b" />
+
+
+
 ## Requirements
 
 - Python 3.6 or newer
